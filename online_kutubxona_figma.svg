@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3900" height="1160" viewBox="0 0 3900 1160">
+<defs>
+ <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1D4ED8"/><stop offset="1" stop-color="#4F8DF7"/></linearGradient>
+ <linearGradient id="cover1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6EA5F7"/><stop offset="1" stop-color="#244B9C"/></linearGradient>
+ <linearGradient id="cover2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#D58B62"/><stop offset="1" stop-color="#7E3F36"/></linearGradient>
+ <linearGradient id="cover3" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6B9E86"/><stop offset="1" stop-color="#28594D"/></linearGradient>
+</defs>
+<rect width="3900" height="1160" fill="#EEF2F8"/>
+
+<text x="35" y="32" font-family="Inter, Arial" font-size="16" font-weight="700" fill="#60718B" text-anchor="start">01  /  BOSH SAHIFA — DESKTOP</text>
+<rect x="35" y="55" width="1440" height="1030" rx="22" fill="#F7F9FD" stroke="#DCE4EF" stroke-width="1"/>
+<rect x="35" y="55" width="245" height="1030" rx="22" fill="#FFFFFF"/>
+<rect x="60" y="82" width="40" height="40" rx="12" fill="url(#hero)"/>
+<text x="80" y="109" font-family="Inter, Arial" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="middle">▤</text>
+<text x="112" y="103" font-family="Inter, Arial" font-size="21" font-weight="800" fill="#17233B" text-anchor="start">kitobxona</text>
+<text x="112" y="119" font-family="Inter, Arial" font-size="8" font-weight="700" fill="#9AA6B8" text-anchor="start">ONLINE KUTUBXONA</text>
+<text x="63" y="178" font-family="Inter, Arial" font-size="10" font-weight="700" fill="#A0AABC" text-anchor="start">MENYU</text>
+<rect x="52" y="195" width="210" height="43" rx="11" fill="#EDF4FF"/>
+<text x="80" y="223" font-family="Inter, Arial" font-size="20" font-weight="700" fill="#2563EB" text-anchor="start">⌂</text>
+<text x="113" y="222" font-family="Inter, Arial" font-size="13" font-weight="700" fill="#2563EB" text-anchor="start">Bosh sahifa</text>
+<text x="80" y="277" font-family="Inter, Arial" font-size="19" font-weight="600" fill="#8290A6" text-anchor="start">▤</text>
+<text x="113" y="276" font-family="Inter, Arial" font-size="13" font-weight="600" fill="#718096" text-anchor="start">Barcha kitoblar</text>
+<text x="80" y="329" font-family="Inter, Arial" font-size="20" font-weight="600" fill="#8290A6" text-anchor="start">♡</text>
+<text x="113" y="328" font-family="Inter, Arial" font-size="13" font-weight="600" fill="#718096" text-anchor="start">Sevimlilar</text>
+<rect x="53" y="850" width="209" height="115" rx="14" fill="#F0F5FF"/>
+<text x="69" y="880" font-family="Inter, Arial" font-size="20" font-weight="700" fill="#2563EB" text-anchor="start">✦</text>
+<text x="69" y="907" font-family="Inter, Arial" font-size="12" font-weight="700" fill="#253653" text-anchor="start">Bilim — eng katta</text>
+<text x="69" y="925" font-family="Inter, Arial" font-size="12" font-weight="700" fill="#253653" text-anchor="start">boylik.</text>
+<text x="69" y="947" font-family="Inter, Arial" font-size="10" font-weight="400" fill="#8491A5" text-anchor="start">Har kuni yangi sahifa.</text>
+<line x1="280" y1="55" x2="280" y2="1085" stroke="#E8EDF5" stroke-width="1"/>
+<text x="313" y="103" font-family="Inter, Arial" font-size="12" font-weight="500" fill="#8794A8" text-anchor="start">Kitobxona   /   Bosh sahifa</text>
+<text x="1405" y="103" font-family="Inter, Arial" font-size="12" font-weight="600" fill="#596A82" text-anchor="end">☾   ◉  Kitobxon</text>
+<text x="313" y="167" font-family="Inter, Arial" font-size="10" font-weight="800" fill="#2563EB" text-anchor="start">KITOBLAR OLAMIGA XUSH KELIBSIZ</text>
+<text x="313" y="215" font-family="Inter, Arial" font-size="34" font-weight="800" fill="#17233B" text-anchor="start">Har bir kitob — yangi</text>
+<text x="313" y="257" font-family="Inter, Arial" font-size="34" font-weight="800" fill="#2563EB" text-anchor="start">bir olam.</text>
+<text x="313" y="286" font-family="Inter, Arial" font-size="13" font-weight="400" fill="#8491A5" text-anchor="start">O‘zingizga yoqqan kitobni toping va bilim sari yangi qadam qo‘ying.</text>
+<rect x="1115" y="148" width="230" height="145" rx="70" fill="#EAF2FF"/>
+<text x="1230" y="236" font-family="Inter, Arial" font-size="65" font-weight="700" fill="#3978E7" text-anchor="middle">▤</text>
+<rect x="313" y="322" width="1085" height="94" rx="15" fill="url(#hero)"/>
+<text x="338" y="357" font-family="Inter, Arial" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="start">Qaysi kitobni izlayapsiz?</text>
+<text x="338" y="382" font-family="Inter, Arial" font-size="10" font-weight="400" fill="#DDEAFF" text-anchor="start">Minglab sahifalar orasidan o‘zingizga keraklisini toping.</text>
+<rect x="805" y="344" width="565" height="48" rx="10" fill="#FFFFFF"/>
+<text x="828" y="374" font-family="Inter, Arial" font-size="12" font-weight="400" fill="#91A0B5" text-anchor="start">⌕   Kitob nomi yoki muallifni yozing...</text>
+<rect x="313" y="440" width="345" height="92" rx="14" fill="#FFFFFF" stroke="#E8EDF5" stroke-width="1"/>
+<rect x="330" y="461" width="46" height="46" rx="13" fill="#EAF2FF"/>
+<text x="353" y="491" font-family="Inter, Arial" font-size="22" font-weight="700" fill="#3978E7" text-anchor="middle">▤</text>
+<text x="391" y="470" font-family="Inter, Arial" font-size="10" font-weight="500" fill="#8794A8" text-anchor="start">Jami kitoblar</text>
+<text x="391" y="496" font-family="Inter, Arial" font-size="23" font-weight="800" fill="#17233B" text-anchor="start">24</text>
+<text x="455" y="495" font-family="Inter, Arial" font-size="9" font-weight="400" fill="#A0AABC" text-anchor="start">Katalogdagi barcha kitoblar</text>
+<rect x="678" y="440" width="345" height="92" rx="14" fill="#FFFFFF" stroke="#E8EDF5" stroke-width="1"/>
+<rect x="695" y="461" width="46" height="46" rx="13" fill="#F1EDFF"/>
+<text x="718" y="491" font-family="Inter, Arial" font-size="22" font-weight="700" fill="#3978E7" text-anchor="middle">✧</text>
+<text x="756" y="470" font-family="Inter, Arial" font-size="10" font-weight="500" fill="#8794A8" text-anchor="start">Kitob janrlari</text>
+<text x="756" y="496" font-family="Inter, Arial" font-size="23" font-weight="800" fill="#17233B" text-anchor="start">8</text>
+<text x="820" y="495" font-family="Inter, Arial" font-size="9" font-weight="400" fill="#A0AABC" text-anchor="start">Turli yo‘nalishlar</text>
+<rect x="1043" y="440" width="345" height="92" rx="14" fill="#FFFFFF" stroke="#E8EDF5" stroke-width="1"/>
+<rect x="1060" y="461" width="46" height="46" rx="13" fill="#FFF3E6"/>
+<text x="1083" y="491" font-family="Inter, Arial" font-size="22" font-weight="700" fill="#3978E7" text-anchor="middle">♡</text>
+<text x="1121" y="470" font-family="Inter, Arial" font-size="10" font-weight="500" fill="#8794A8" text-anchor="start">Sevimlilar</text>
+<text x="1121" y="496" font-family="Inter, Arial" font-size="23" font-weight="800" fill="#17233B" text-anchor="start">6</text>
+<text x="1185" y="495" font-family="Inter, Arial" font-size="9" font-weight="400" fill="#A0AABC" text-anchor="start">Siz belgilagan kitoblar</text>
+<text x="313" y="590" font-family="Inter, Arial" font-size="22" font-weight="800" fill="#17233B" text-anchor="start">Ommabop kitoblar</text>
+<text x="1395" y="590" font-family="Inter, Arial" font-size="11" font-weight="700" fill="#2563EB" text-anchor="end">Barchasini ko‘rish  →</text>
+<rect x="313" y="615" width="220" height="300" rx="15" fill="#FFFFFF" stroke="#E8EDF5" stroke-width="1"/><rect x="325" y="627" width="196" height="174" rx="11" fill="#6EA5F7"/><path d="M363 658 Q423 640 483 658 L483 770 Q423 752 363 770 Z" fill="#244B9C" opacity=".7"/><text x="423" y="708" font-family="Inter, Arial" font-size="34" font-weight="700" fill="#FFFFFF" text-anchor="middle">✦</text><text x="423" y="736" font-family="Inter, Arial" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">O‘tkan kunlar</text><rect x="335" y="638" width="72" height="22" rx="11" fill="#FFFFFF"/><text x="371" y="653" font-family="Inter, Arial" font-size="9" font-weight="700" fill="#315FAF" text-anchor="middle">ROMAN</text><text x="338" y="835" font-family="Inter, Arial" font-size="14" font-weight="700" fill="#17233B" text-anchor="start">O‘tkan kunlar</text><text x="338" y="857" font-family="Inter, Arial" font-size="11" font-weight="400" fill="#8491A5" text-anchor="start">Abdulla Qodiriy</text><line x1="335" y1="873" x2="511" y2="873" stroke="#E8EDF5" stroke-width="1"/><text x="338" y="895" font-family="Inter, Arial" font-size="10" font-weight="500" fill="#8491A5" text-anchor="start">📖  1926</text><text x="506" y="895" font-family="Inter, Arial" font-size="18" font-weight="700" fill="#E36A87" text-anchor="end">♡</text>
+<rect x="558" y="615" width="220" height="300" rx="15" fill="#FFFFFF" stroke="#E8EDF5" stroke-width="1"/><rect x="570" y="627" width="196" height="174" rx="11" fill="#D58B62"/><path d="M608 658 Q668 640 728 658 L728 770 Q668 752 608 770 Z" fill="#7E3F36" opacity=".7"/><text x="668" y="708" font-family="Inter, Arial" font-size="34" font-weight="700" fill="#FFFFFF" text-anchor="middle">✦</text><text x="668" y="736" font-family="Inter, Arial" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">Mehrobdan chayon</text><rect x="580" y="638" width="72" height="22" rx="11" fill="#FFFFFF"/><text x="616" y="653" font-family="Inter, Arial" font-size="9" font-weight="700" fill="#315FAF" text-anchor="middle">TARIXIY</text><text x="583" y="835" font-family="Inter, Arial" font-size="14" font-weight="700" fill="#17233B" text-anchor="start">Mehrobdan chayon</text><text x="583" y="857" font-family="Inter, Arial" font-size="11" font-weight="400" fill="#8491A5" text-anchor="start">Abdulla Qodiriy</text><line x1="580" y1="873" x2="756" y2="873" stroke="#E8EDF5" stroke-width="1"/><text x="583" y="895" font-family="Inter, Arial" font-size="10" font-weight="500" fill="#8491A5" text-anchor="start">📖  1929</text><text x="751" y="895" font-family="Inter, Arial" font-size="18" font-weight="700" fill="#E36A87" text-anchor="end">♡</text>
+<rect x="803" y="615" width="220" height="300" rx="15" fill="#FFFFFF" stroke="#E8EDF5" stroke-width="1"/><rect x="815" y="627" width="196" height="174" rx="11" fill="#6B9E86"/><path d="M853 658 Q913 640 973 658 L973 770 Q913 752 853 770 Z" fill="#28594D" opacity=".7"/><text x="913" y="708" font-family="Inter, Arial" font-size="34" font-weight="700" fill="#FFFFFF" text-anchor="middle">✦</text><text x="913" y="736" font-family="Inter, Arial" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">Shum bola</text><rect x="825" y="638" width="72" height="22" rx="11" fill="#FFFFFF"/><text x="861" y="653" font-family="Inter, Arial" font-size="9" font-weight="700" fill="#315FAF" text-anchor="middle">KLASSIKA</text><text x="828" y="835" font-family="Inter, Arial" font-size="14" font-weight="700" fill="#17233B" text-anchor="start">Shum bola</text><text x="828" y="857" font-family="Inter, Arial" font-size="11" font-weight="400" fill="#8491A5" text-anchor="start">G‘afur G‘ulom</text><line x1="825" y1="873" x2="1001" y2="873" stroke="#E8EDF5" stroke-width="1"/><text x="828" y="895" font-family="Inter, Arial" font-size="10" font-weight="500" fill="#8491A5" text-anchor="start">📖  1936</text><text x="996" y="895" font-family="Inter, Arial" font-size="18" font-weight="700" fill="#E36A87" text-anchor="end">♡</text>
+<rect x="1048" y="615" width="220" height="300" rx="15" fill="#FFFFFF" stroke="#E8EDF5" stroke-width="1"/><rect x="1060" y="627" width="196" height="174" rx="11" fill="#8B78C9"/><path d="M1098 658 Q1158 640 1218 658 L1218 770 Q1158 752 1098 770 Z" fill="#43347D" opacity=".7"/><text x="1158" y="708" font-family="Inter, Arial" font-size="34" font-weight="700" fill="#FFFFFF" text-anchor="middle">✦</text><text x="1158" y="736" font-family="Inter, Arial" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">Sariq devni minib</text><rect x="1070" y="638" width="72" height="22" rx="11" fill="#FFFFFF"/><text x="1106" y="653" font-family="Inter, Arial" font-size="9" font-weight="700" fill="#315FAF" text-anchor="middle">SARGUZASHT</text><text x="1073" y="835" font-family="Inter, Arial" font-size="14" font-weight="700" fill="#17233B" text-anchor="start">Sariq devni minib</text><text x="1073" y="857" font-family="Inter, Arial" font-size="11" font-weight="400" fill="#8491A5" text-anchor="start">Xudoyberdi To‘xtaboyev</text><line x1="1070" y1="873" x2="1246" y2="873" stroke="#E8EDF5" stroke-width="1"/><text x="1073" y="895" font-family="Inter, Arial" font-size="10" font-weight="500" fill="#8491A5" text-anchor="start">📖  1968</text><text x="1241" y="895" font-family="Inter, Arial" font-size="18" font-weight="700" fill="#E36A87" text-anchor="end">♡</text>
+<text x="313" y="1002" font-family="Inter, Arial" font-size="13" font-weight="700" fill="#17233B" text-anchor="start">✦   Izlanishdan to‘xtamang!</text>
+<text x="313" y="1023" font-family="Inter, Arial" font-size="10" font-weight="400" fill="#8794A8" text-anchor="start">Har bir o‘qilgan kitob sizni yangi g‘oyalar sari yetaklaydi.</text>
+<rect x="1230" y="985" width="168" height="42" rx="10" fill="#2563EB"/>
+<text x="1314" y="1011" font-family="Inter, Arial" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">Katalogni ko‘rish  →</text>
+<text x="1535" y="32" font-family="Inter, Arial" font-size="16" font-weight="700" fill="#60718B" text-anchor="start">02  /  KITOB BATAFSIL — DESKTOP</text>
+<rect x="1535" y="55" width="1100" height="1030" rx="22" fill="#F7F9FD" stroke="#DCE4EF" stroke-width="1"/>
+<rect x="1535" y="55" width="1100" height="70" rx="22" fill="#FFFFFF"/>
+<text x="1567" y="98" font-family="Inter, Arial" font-size="19" font-weight="800" fill="#17233B" text-anchor="start">kitobxona</text>
+<text x="2595" y="98" font-family="Inter, Arial" font-size="11" font-weight="500" fill="#8794A8" text-anchor="end">Katalog   /   Kitob haqida</text>
+<rect x="1595" y="165" width="980" height="850" rx="18" fill="#FFFFFF" stroke="#E8EDF5" stroke-width="1"/>
+<rect x="1633" y="215" width="315" height="460" rx="15" fill="url(#cover1)"/>
+<text x="1790" y="400" font-family="Inter, Arial" font-size="76" font-weight="700" fill="#FFFFFF" text-anchor="middle">✦</text>
+<text x="1790" y="460" font-family="Inter, Arial" font-size="23" font-weight="800" fill="#FFFFFF" text-anchor="middle">O‘TKAN KUNLAR</text>
+<text x="1790" y="495" font-family="Inter, Arial" font-size="11" font-weight="600" fill="#E8F1FF" text-anchor="middle">ABDULLA QODIRIY</text>
+<rect x="2005" y="218" width="90" height="27" rx="14" fill="#EDF4FF"/>
+<text x="2050" y="236" font-family="Inter, Arial" font-size="10" font-weight="800" fill="#2563EB" text-anchor="middle">ROMAN</text>
+<text x="2005" y="296" font-family="Inter, Arial" font-size="32" font-weight="800" fill="#17233B" text-anchor="start">O‘tkan kunlar</text>
+<text x="2005" y="327" font-family="Inter, Arial" font-size="14" font-weight="500" fill="#8491A5" text-anchor="start">Abdulla Qodiriy</text>
+<line x1="2005" y1="356" x2="2530" y2="356" stroke="#E8EDF5" stroke-width="1"/>
+<text x="2005" y="389" font-family="Inter, Arial" font-size="9" font-weight="700" fill="#9AA6B8" text-anchor="start">NASHR YILI</text>
+<text x="2005" y="416" font-family="Inter, Arial" font-size="15" font-weight="700" fill="#17233B" text-anchor="start">1926</text>
+<text x="2125" y="389" font-family="Inter, Arial" font-size="9" font-weight="700" fill="#9AA6B8" text-anchor="start">JANR</text>
+<text x="2125" y="416" font-family="Inter, Arial" font-size="15" font-weight="700" fill="#17233B" text-anchor="start">Roman</text>
+<text x="2275" y="389" font-family="Inter, Arial" font-size="9" font-weight="700" fill="#9AA6B8" text-anchor="start">KATALOG RAQAMI</text>
+<text x="2275" y="416" font-family="Inter, Arial" font-size="15" font-weight="700" fill="#17233B" text-anchor="start">KB-0001</text>
+<line x1="2005" y1="440" x2="2530" y2="440" stroke="#E8EDF5" stroke-width="1"/>
+<text x="2005" y="478" font-family="Inter, Arial" font-size="15" font-weight="700" fill="#17233B" text-anchor="start">Kitob haqida</text>
+<text x="2005" y="510" font-family="Inter, Arial" font-size="12" font-weight="400" fill="#8491A5" text-anchor="start">O‘zbek adabiyotining mashhur romani. Asarda Otabek</text>
+<text x="2005" y="533" font-family="Inter, Arial" font-size="12" font-weight="400" fill="#8491A5" text-anchor="start">va Kumushning muhabbati, oila, jamiyat va tarixiy</text>
+<text x="2005" y="556" font-family="Inter, Arial" font-size="12" font-weight="400" fill="#8491A5" text-anchor="start">davr manzaralari ta’sirchan tasvirlangan.</text>
+<rect x="2005" y="600" width="150" height="44" rx="10" fill="#2563EB"/>
+<text x="2080" y="627" font-family="Inter, Arial" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">✎  Tahrirlash</text>
+<rect x="2170" y="600" width="130" height="44" rx="10" fill="#FFF0F2"/>
+<text x="2235" y="627" font-family="Inter, Arial" font-size="11" font-weight="700" fill="#E34E67" text-anchor="middle">O‘chirish</text>
+<rect x="2320" y="600" width="130" height="44" rx="10" fill="#EDF4FF"/>
+<text x="2385" y="627" font-family="Inter, Arial" font-size="11" font-weight="700" fill="#2563EB" text-anchor="middle">♡  Sevimli</text>
+<text x="1633" y="740" font-family="Inter, Arial" font-size="10" font-weight="800" fill="#2563EB" text-anchor="start">O‘QISH UCHUN TAVSIYA</text>
+<text x="1633" y="778" font-family="Inter, Arial" font-size="13" font-weight="500" fill="#53647D" text-anchor="start">Bu asar o‘zbek mumtoz adabiyotini yaqindan bilishni istagan kitobxonlar uchun.</text>
+<text x="2675" y="32" font-family="Inter, Arial" font-size="16" font-weight="700" fill="#60718B" text-anchor="start">03  /  KITOB QO‘SHISH — DESKTOP</text>
+<rect x="2675" y="55" width="1100" height="1030" rx="22" fill="#F7F9FD" stroke="#DCE4EF" stroke-width="1"/>
+<rect x="2675" y="55" width="1100" height="70" rx="22" fill="#FFFFFF"/>
+<text x="2707" y="98" font-family="Inter, Arial" font-size="19" font-weight="800" fill="#17233B" text-anchor="start">kitobxona</text>
+<text x="3735" y="98" font-family="Inter, Arial" font-size="11" font-weight="500" fill="#8794A8" text-anchor="end">Katalog   /   Yangi kitob</text>
+<rect x="2855" y="150" width="740" height="880" rx="18" fill="#FFFFFF" stroke="#E8EDF5" stroke-width="1"/>
+<text x="2895" y="203" font-family="Inter, Arial" font-size="10" font-weight="800" fill="#2563EB" text-anchor="start">KATALOG BOSHQARUVI</text>
+<text x="2895" y="242" font-family="Inter, Arial" font-size="25" font-weight="800" fill="#17233B" text-anchor="start">Yangi kitob qo‘shish</text>
+<text x="2895" y="269" font-family="Inter, Arial" font-size="12" font-weight="400" fill="#8794A8" text-anchor="start">Kitob haqidagi ma’lumotlarni to‘ldiring.</text>
+<text x="2895" y="300" font-family="Inter, Arial" font-size="10" font-weight="700" fill="#53647D" text-anchor="start">KITOB NOMI *</text>
+<rect x="2895" y="312" width="660" height="48" rx="9" fill="#F9FBFE" stroke="#E3EAF3" stroke-width="1"/>
+<text x="2909" y="341" font-family="Inter, Arial" font-size="11" font-weight="400" fill="#A0AABC" text-anchor="start">Masalan: O‘tkan kunlar</text>
+<text x="2895" y="392" font-family="Inter, Arial" font-size="10" font-weight="700" fill="#53647D" text-anchor="start">MUALLIF *</text>
+<rect x="2895" y="404" width="315" height="48" rx="9" fill="#F9FBFE" stroke="#E3EAF3" stroke-width="1"/>
+<text x="2909" y="433" font-family="Inter, Arial" font-size="11" font-weight="400" fill="#A0AABC" text-anchor="start">Muallif ismi</text>
+<text x="3240" y="392" font-family="Inter, Arial" font-size="10" font-weight="700" fill="#53647D" text-anchor="start">JANR *</text>
+<rect x="3240" y="404" width="315" height="48" rx="9" fill="#F9FBFE" stroke="#E3EAF3" stroke-width="1"/>
+<text x="3254" y="433" font-family="Inter, Arial" font-size="11" font-weight="400" fill="#A0AABC" text-anchor="start">Masalan: Roman</text>
+<text x="2895" y="484" font-family="Inter, Arial" font-size="10" font-weight="700" fill="#53647D" text-anchor="start">NASHR YILI *</text>
+<rect x="2895" y="496" width="315" height="48" rx="9" fill="#F9FBFE" stroke="#E3EAF3" stroke-width="1"/>
+<text x="2909" y="525" font-family="Inter, Arial" font-size="11" font-weight="400" fill="#A0AABC" text-anchor="start">Masalan: 2024</text>
+<text x="3240" y="484" font-family="Inter, Arial" font-size="10" font-weight="700" fill="#53647D" text-anchor="start">MUQOVA RASMI (URL)</text>
+<rect x="3240" y="496" width="315" height="48" rx="9" fill="#F9FBFE" stroke="#E3EAF3" stroke-width="1"/>
+<text x="3254" y="525" font-family="Inter, Arial" font-size="11" font-weight="400" fill="#A0AABC" text-anchor="start">https://...</text>
+<text x="2895" y="576" font-family="Inter, Arial" font-size="10" font-weight="700" fill="#53647D" text-anchor="start">KITOB HAQIDA QISQACHA</text>
+<rect x="2895" y="588" width="660" height="116" rx="9" fill="#F9FBFE" stroke="#E3EAF3" stroke-width="1"/>
+<text x="2909" y="619" font-family="Inter, Arial" font-size="11" font-weight="400" fill="#A0AABC" text-anchor="start">Kitob mazmuni haqida yozing...</text>
+<text x="2910" y="735" font-family="Inter, Arial" font-size="9" font-weight="400" fill="#A0AABC" text-anchor="start">650 belgigacha.</text>
+<line x1="2895" y1="935" x2="3555" y2="935" stroke="#E8EDF5" stroke-width="1"/>
+<rect x="3295" y="955" width="115" height="43" rx="10" fill="#F7F9FD" stroke="#E3EAF3" stroke-width="1"/>
+<text x="3352" y="982" font-family="Inter, Arial" font-size="11" font-weight="700" fill="#64748B" text-anchor="middle">Bekor qilish</text>
+<rect x="3425" y="955" width="130" height="43" rx="10" fill="#2563EB"/>
+<text x="3490" y="982" font-family="Inter, Arial" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">Saqlash  →</text>
+<text x="3800" y="32" font-family="Inter, Arial" font-size="16" font-weight="700" fill="#60718B" text-anchor="start">04  /  MOBIL — HOME</text>
+<rect x="3800" y="55" width="390" height="1030" rx="25" fill="#F7F9FD" stroke="#DCE4EF" stroke-width="1"/>
+<rect x="3800" y="55" width="390" height="67" rx="25" fill="#FFFFFF"/>
+<text x="3822" y="96" font-family="Inter, Arial" font-size="22" font-weight="700" fill="#64748B" text-anchor="start">☰</text>
+<text x="3870" y="96" font-family="Inter, Arial" font-size="18" font-weight="800" fill="#17233B" text-anchor="start">kitobxona</text>
+<text x="4165" y="96" font-family="Inter, Arial" font-size="18" font-weight="700" fill="#2563EB" text-anchor="end">◉</text>
+<text x="3822" y="164" font-family="Inter, Arial" font-size="8" font-weight="800" fill="#2563EB" text-anchor="start">KITOBLAR OLAMIGA XUSH KELIBSIZ</text>
+<text x="3822" y="205" font-family="Inter, Arial" font-size="25" font-weight="800" fill="#17233B" text-anchor="start">Har bir kitob —</text>
+<text x="3822" y="237" font-family="Inter, Arial" font-size="25" font-weight="800" fill="#2563EB" text-anchor="start">yangi bir olam.</text>
+<text x="3822" y="260" font-family="Inter, Arial" font-size="10" font-weight="400" fill="#8794A8" text-anchor="start">Bilim sari yangi qadam qo‘ying.</text>
+<rect x="3820" y="284" width="350" height="94" rx="14" fill="url(#hero)"/>
+<text x="3838" y="315" font-family="Inter, Arial" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start">Qaysi kitobni izlayapsiz?</text>
+<rect x="3837" y="330" width="316" height="34" rx="8" fill="#FFFFFF"/>
+<text x="3850" y="352" font-family="Inter, Arial" font-size="10" font-weight="400" fill="#9AA6B8" text-anchor="start">⌕  Kitob nomi yoki muallif...</text>
+<rect x="3820" y="396" width="108" height="75" rx="12" fill="#FFFFFF" stroke="#E8EDF5" stroke-width="1"/>
+<rect x="3940" y="396" width="108" height="75" rx="12" fill="#FFFFFF" stroke="#E8EDF5" stroke-width="1"/>
+<rect x="4060" y="396" width="110" height="75" rx="12" fill="#FFFFFF" stroke="#E8EDF5" stroke-width="1"/>
+<text x="3832" y="420" font-family="Inter, Arial" font-size="9" font-weight="500" fill="#8794A8" text-anchor="start">Kitoblar</text>
+<text x="3832" y="449" font-family="Inter, Arial" font-size="20" font-weight="800" fill="#17233B" text-anchor="start">24</text>
+<text x="3952" y="420" font-family="Inter, Arial" font-size="9" font-weight="500" fill="#8794A8" text-anchor="start">Janrlar</text>
+<text x="3952" y="449" font-family="Inter, Arial" font-size="20" font-weight="800" fill="#17233B" text-anchor="start">8</text>
+<text x="4072" y="420" font-family="Inter, Arial" font-size="9" font-weight="500" fill="#8794A8" text-anchor="start">Sevimli</text>
+<text x="4072" y="449" font-family="Inter, Arial" font-size="20" font-weight="800" fill="#17233B" text-anchor="start">6</text>
+<text x="3820" y="515" font-family="Inter, Arial" font-size="17" font-weight="800" fill="#17233B" text-anchor="start">Ommabop kitoblar</text>
+<text x="4165" y="515" font-family="Inter, Arial" font-size="9" font-weight="700" fill="#2563EB" text-anchor="end">Barchasi →</text>
+<rect x="3820" y="535" width="220" height="300" rx="15" fill="#FFFFFF" stroke="#E8EDF5" stroke-width="1"/><rect x="3832" y="547" width="196" height="174" rx="11" fill="#6EA5F7"/><path d="M3870 578 Q3930 560 3990 578 L3990 690 Q3930 672 3870 690 Z" fill="#244B9C" opacity=".7"/><text x="3930" y="628" font-family="Inter, Arial" font-size="34" font-weight="700" fill="#FFFFFF" text-anchor="middle">✦</text><text x="3930" y="656" font-family="Inter, Arial" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">O‘tkan kunlar</text><rect x="3842" y="558" width="72" height="22" rx="11" fill="#FFFFFF"/><text x="3878" y="573" font-family="Inter, Arial" font-size="9" font-weight="700" fill="#315FAF" text-anchor="middle">ROMAN</text><text x="3845" y="755" font-family="Inter, Arial" font-size="14" font-weight="700" fill="#17233B" text-anchor="start">O‘tkan kunlar</text><text x="3845" y="777" font-family="Inter, Arial" font-size="11" font-weight="400" fill="#8491A5" text-anchor="start">Abdulla Qodiriy</text><line x1="3842" y1="793" x2="4018" y2="793" stroke="#E8EDF5" stroke-width="1"/><text x="3845" y="815" font-family="Inter, Arial" font-size="10" font-weight="500" fill="#8491A5" text-anchor="start">📖  1926</text><text x="4013" y="815" font-family="Inter, Arial" font-size="18" font-weight="700" fill="#E36A87" text-anchor="end">♡</text>
+<rect x="3820" y="535" width="165" height="260" rx="12" fill="#FFFFFF" stroke="#E8EDF5" stroke-width="1"/>
+<rect x="3829" y="544" width="147" height="145" rx="9" fill="url(#cover1)"/>
+<text x="3902" y="620" font-family="Inter, Arial" font-size="30" font-weight="700" fill="#FFFFFF" text-anchor="middle">✦</text>
+<text x="3902" y="649" font-family="Inter, Arial" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">O‘TKAN KUNLAR</text>
+<rect x="3838" y="553" width="57" height="17" rx="9" fill="#FFFFFF"/>
+<text x="3866" y="565" font-family="Inter, Arial" font-size="7" font-weight="800" fill="#2563EB" text-anchor="middle">ROMAN</text>
+<text x="3831" y="714" font-family="Inter, Arial" font-size="11" font-weight="700" fill="#17233B" text-anchor="start">O‘tkan kunlar</text>
+<text x="3831" y="733" font-family="Inter, Arial" font-size="9" font-weight="400" fill="#8794A8" text-anchor="start">Abdulla Qodiriy</text>
+<line x1="3831" y1="747" x2="3974" y2="747" stroke="#E8EDF5" stroke-width="1"/>
+<text x="3831" y="771" font-family="Inter, Arial" font-size="9" font-weight="500" fill="#8794A8" text-anchor="start">1926</text>
+<rect x="4005" y="535" width="165" height="260" rx="12" fill="#FFFFFF" stroke="#E8EDF5" stroke-width="1"/>
+<rect x="4014" y="544" width="147" height="145" rx="9" fill="url(#cover2)"/>
+<text x="4087" y="620" font-family="Inter, Arial" font-size="30" font-weight="700" fill="#FFFFFF" text-anchor="middle">✦</text>
+<text x="4087" y="649" font-family="Inter, Arial" font-size="9" font-weight="700" fill="#FFFFFF" text-anchor="middle">MEHROBDAN CHAYON</text>
+<rect x="4023" y="553" width="57" height="17" rx="9" fill="#FFFFFF"/>
+<text x="4051" y="565" font-family="Inter, Arial" font-size="7" font-weight="800" fill="#2563EB" text-anchor="middle">TARIXIY</text>
+<text x="4016" y="714" font-family="Inter, Arial" font-size="10" font-weight="700" fill="#17233B" text-anchor="start">Mehrobdan chayon</text>
+<text x="4016" y="733" font-family="Inter, Arial" font-size="9" font-weight="400" fill="#8794A8" text-anchor="start">Abdulla Qodiriy</text>
+<line x1="4016" y1="747" x2="4159" y2="747" stroke="#E8EDF5" stroke-width="1"/>
+<text x="4016" y="771" font-family="Inter, Arial" font-size="9" font-weight="500" fill="#8794A8" text-anchor="start">1929</text>
+<rect x="3820" y="820" width="350" height="90" rx="12" fill="#FFFFFF" stroke="#E8EDF5" stroke-width="1"/>
+<text x="3838" y="852" font-family="Inter, Arial" font-size="12" font-weight="700" fill="#17233B" text-anchor="start">✦  Izlanishdan to‘xtamang!</text>
+<text x="3838" y="875" font-family="Inter, Arial" font-size="9" font-weight="400" fill="#8794A8" text-anchor="start">Har kuni yangi sahifa, yangi imkoniyat.</text>
+<rect x="3820" y="930" width="350" height="52" rx="12" fill="#2563EB"/>
+<text x="3995" y="962" font-family="Inter, Arial" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">Barcha kitoblarni ko‘rish  →</text>
+<rect x="3820" y="1010" width="350" height="48" rx="12" fill="#FFFFFF" stroke="#E8EDF5" stroke-width="1"/>
+<text x="3995" y="1040" font-family="Inter, Arial" font-size="16" font-weight="700" fill="#64748B" text-anchor="middle">⌂       ▤       ♡       ☾</text>
+</svg>
